@@ -1,4 +1,5 @@
 Your complete 7-terminal setup:
+Open the link from terminal 1 to access the unified pragya project.
 
 Terminal 1 - Unified UI:  
 cd C:\Users\laasy\OneDrive\Desktop\combine2\UnifiedLawRAG
