@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unified Legal RAG System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Legal RAG Systems</h1>
+            <p>Select a domain to access the specialized legal assistant</p>
+        </header>
+
+        <main>
+            <div class="cards-grid">
+                <div class="card" onclick="navigateTo('hr')">
+                    <div class="card-icon">⚖️</div>
+                    <h2>HR Law</h2>
+                    <p>Employment law, workplace regulations, labor rights, and HR compliance</p>
+                    <button class="card-btn">Access HR Law →</button>
+                </div>
+
+                <div class="card" onclick="navigateTo('citizen')">
+                    <div class="card-icon">👥</div>
+                    <h2>Citizen Law</h2>
+                    <p>Civil rights, public services, citizen entitlements, and constitutional law</p>
+                    <button class="card-btn">Access Citizen Law →</button>
+                </div>
+
+                <div class="card" onclick="navigateTo('company')">
+                    <div class="card-icon">🏢</div>
+                    <h2>Company Law</h2>
+                    <p>Corporate regulations, business compliance, company formation, and governance</p>
+                    <button class="card-btn">Access Company Law →</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2026 Unified Legal RAG System</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+Your complete 7-terminal setup:
+
+Terminal 1 - Unified UI:  
+cd C:\Users\laasy\OneDrive\Desktop\combine2\UnifiedLawRAG
+npm start
+
+Terminal 2 - HR Law Backend: 
+cd C:\Users\laasy\OneDrive\Desktop\combine2\UnifiedLawRAG\mix1
+C:\Users\laasy\OneDrive\Desktop\mix1\venv\Scripts\Activate.ps1
+python api_server.py
+
+Terminal 3 - HR Law Frontend:
+cd C:\Users\laasy\OneDrive\Desktop\combine2\UnifiedLawRAG\mix1\app  
+npm run dev  
+
+Terminal 4 - Citizen Law Backend:
+cd C:\Users\laasy\OneDrive\Desktop\combine2\UnifiedLawRAG\Citizen_Law_Rag\retrieval
+python app.py
+
+Terminal 5 - Citizen Law Frontend:
+cd C:\Users\laasy\OneDrive\Desktop\combine2\UnifiedLawRAG\Citizen_Law_Rag\front\app
+npm run dev
+
+Terminal 6 - Company Law Backend:
+cd C:\Users\laasy\OneDrive\Desktop\combine2\UnifiedLawRAG\Pragya_companyLaw\companies_act_2013
+python app_faiss.py
+
+Terminal 7 - Company Law Frontend:  
+cd C:\Users\laasy\OneDrive\Desktop\combine2\UnifiedLawRAG\Pragya_companyLaw\app
+npm run dev
